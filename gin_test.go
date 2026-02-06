@@ -1099,7 +1099,6 @@ func TestConcurrentAddRouteAndRoutes(t *testing.T) {
 	assert.Len(t, routes, 20)
 }
 
-
 // Test that updateRouteTrees is called only once
 func TestUpdateRouteTreesCalledOnce(t *testing.T) {
 	SetMode(TestMode)
